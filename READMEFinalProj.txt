@@ -52,10 +52,6 @@ How to Play:
 6. The final result will show whether you won, lost, or tied.
 7. Press Reset if you want to play again.
 
-
-Demo Video Link:
-https://uofnorthflorida-my.sharepoint.com/:v:/g/personal/n01542024_unf_edu/IQDeDKkhNl-UR4StGBJniftmASUqhslbgzF9x7uI2luyJ9g?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=agpqUK
-
 Programming Concepts Used:
 This project uses multiple programming concepts that we learned in class, including:
 
