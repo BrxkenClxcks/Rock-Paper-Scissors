@@ -71,7 +71,3 @@ One challenge I had was making sure the score and round number updated correctly
 Future Improvements:
 In the future, I could improve this project by adding more features. I could add a player name input, a match history section, or a scoreboard that saves results to a file. I could also improve the design of the window by adding colors and images. 
 Overall, this project is a working Rock, Paper, Scissors game with a graphical interface. It lets the player choose the number of rounds, play against the computer, track the score, and see the final result. I also organized the project into multiple files to make the code cleaner and easier to understand.
-
-AI Usage:
-I used AI to help improve the appearance of my GUI and to give me ideas on how to make my application better. I used it for suggestions on layout, organization, and possible features.
-
