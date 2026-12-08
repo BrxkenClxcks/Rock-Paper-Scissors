@@ -53,8 +53,6 @@ How to Play:
 7. Press Reset if you want to play again.
 
 Programming Concepts Used:
-This project uses multiple programming concepts that we learned in class, including:
-
 - Variables to store scores, rounds, and choices
 - Functions to organize the game logic
 - A class to create and manage the GUI
